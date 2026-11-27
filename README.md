@@ -1,8 +1,8 @@
-# CPP Module 06 — Conversions de Types (Casts C++)
+# CPP Module 08 — Conteneurs STL, Itérateurs & Algorithmes
 
-Étude des opérateurs de conversion explicite en **C++98** (`static_cast`, `reinterpret_cast`, `dynamic_cast`) à travers la détection de types scalaires, la sérialisation de pointeurs (`uintptr_t`) et l'identification dynamique à l'exécution (RTTI).
+Exploitation de la **Standard Template Library (STL)** en **C++98** : manipulation des conteneurs séquentiels et associatifs, parcours par itérateurs, algorithmes `<algorithm>` et création d'un conteneur de pile itérable (`MutantStack`).
 
 ```bash
 make
 ```
-<kbd>C++98</kbd> <kbd>Type Casting</kbd> <kbd>RTTI</kbd> <kbd>Serialization</kbd>
+<kbd>C++98</kbd> <kbd>STL</kbd> <kbd>Iterators</kbd> <kbd>Algorithms</kbd>
